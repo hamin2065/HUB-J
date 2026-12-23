@@ -1,0 +1,6 @@
+langchain-anthropic
+langchain-core
+langchain-openai
+numpy
+scikit-learn>=1.2
+sentence-transformers

@@ -1,0 +1,17 @@
+# secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+
+# run outputs and local data
+runs/
+data/
+
+# archives and OS files
+*.zip
+.DS_Store

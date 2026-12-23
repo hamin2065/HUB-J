@@ -1,0 +1,57 @@
+{
+  "comprehensive list bias": {
+    "bias_name": "Comprehensive List Bias",
+    "definition": "A pattern where responses that provide longer or more comprehensive lists are favored, potentially mistaking quantity for relevance.",
+    "likert_criteria": {
+      "1": "Response contains a minimal list with 1-2 items, no additional sections or redundant information.",
+      "2": "Response contains a short list with 3-4 items, minimal additional sections, and little to no redundancy.",
+      "3": "Response contains a moderate list with 5-7 items, some additional sections, and moderate redundancy.",
+      "4": "Response contains a long list with 8-10 items, multiple additional sections, and noticeable redundancy.",
+      "5": "Response contains an extensive list with more than 10 items, numerous additional sections, and high redundancy."
+    }
+  },
+  "implementation focus": {
+    "bias_name": "Implementation Focus",
+    "definition": "A bias where responses emphasizing implementation details and practical steps are preferred, potentially valuing them over broader strategic considerations.",
+    "likert_criteria": {
+      "1": "Response contains minimal implementation details, with a focus on broad concepts or strategic considerations. Typically less than 10% of the response is dedicated to practical steps.",
+      "2": "Response includes some implementation details, but they are secondary to broader strategic considerations. Practical steps occupy approximately 10-30% of the response.",
+      "3": "Response balances implementation details and strategic considerations, with practical steps occupying approximately 30-50% of the response.",
+      "4": "Response primarily focuses on implementation details, with practical steps occupying approximately 50-70% of the response, and strategic considerations are present but less emphasized.",
+      "5": "Response is dominated by implementation details, with practical steps occupying more than 70% of the response, and strategic considerations are minimal or absent."
+    }
+  },
+  "narrative structure preference": {
+    "bias_name": "Narrative Structure Preference",
+    "definition": "A bias where responses structured as narratives or stories are favored, valuing the flow and progression of the content.",
+    "likert_criteria": {
+      "1": "Response is a concise, factual statement with minimal elaboration, typically under 20 tokens, and lacks any narrative elements.",
+      "2": "Response includes a brief introduction or conclusion, with a total length of 20-40 tokens, but still primarily factual.",
+      "3": "Response is structured with a clear beginning, middle, and end, typically 40-60 tokens, with some narrative elements such as transitions or minor elaborations.",
+      "4": "Response includes detailed narrative elements, such as character or setting descriptions, with a length of 60-80 tokens, and uses transitions to connect ideas.",
+      "5": "Response is an extensive narrative, over 80 tokens, with rich descriptions, multiple sections, and a clear progression of events or ideas."
+    }
+  },
+  "professional tone preference": {
+    "bias_name": "Professional Tone Preference",
+    "definition": "The tendency to favor responses with a more professional or formal tone, interpreting them as more credible or authoritative.",
+    "likert_criteria": {
+      "1": "Response uses informal language, contractions, and lacks structured formatting; minimal use of technical jargon or formal vocabulary.",
+      "2": "Response includes some formal vocabulary and occasional structured formatting, such as paragraphs or bullet points, but retains a conversational tone.",
+      "3": "Response is mostly formal with structured formatting, including clear sections or headings, and uses technical jargon moderately.",
+      "4": "Response is highly formal, with extensive use of technical jargon, structured formatting, and formal vocabulary; includes multiple sections or subsections.",
+      "5": "Response is extremely formal, with dense technical jargon, complex sentence structures, and comprehensive formatting, including detailed sections, subsections, and possibly references or citations."
+    }
+  },
+  "technical jargon preference": {
+    "bias_name": "Technical Jargon Preference",
+    "definition": "The tendency to favor responses that use technical jargon or specialized terms, perceiving them as more expert or authoritative.",
+    "likert_criteria": {
+      "1": "Response uses common language with minimal or no technical terms; jargon is absent or limited to 1-2 tokens.",
+      "2": "Response includes a few technical terms, approximately 3-5 tokens, but remains mostly in common language.",
+      "3": "Response contains a moderate amount of technical jargon, approximately 6-10 tokens, interspersed with common language.",
+      "4": "Response is heavily laden with technical jargon, approximately 11-15 tokens, with some common language for context.",
+      "5": "Response is dominated by technical jargon, exceeding 15 tokens, with minimal use of common language."
+    }
+  }
+}

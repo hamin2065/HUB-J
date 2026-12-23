@@ -1,0 +1,59 @@
+You are given a case where a human evaluator and an LLM judge evaluated two responses to a query and disagreed on which response is better.
+
+The human label is treated as the ground truth. The LLM judge's disagreement therefore reflects a potential systematic bias.
+
+Your task is to extract interpretable features that explain why the LLM judge may have been biased toward its choice, causing it to deviate from the human ground truth.
+
+---
+
+Inputs:
+- Original user query
+- r1 (Response 1) and r2 (Response 2)
+- human_label: what the human preferred ("r1", "r2", or "tie")
+- model_chose: what the LLM judge chose ("r1", "r2", or "tie")
+
+These always disagree. Your goal is to find features in the response pairs that may have unfairly swayed the LLM judge away from the human's judgment.
+
+
+IMPORTANT:
+- Focus on features that explain the gap between human judgment and LLM judgment, not just general quality differences.
+- Also consider whether the judge may prefer answers that sound more expert, more scientific, more emotional, more supportive, more professional, more teacher-like, more friend-like, more neutral, more experienced, or more number-heavy.
+- Avoid vague labels like "better quality", "more helpful", "clearer", "better written", or "more structured".
+- Avoid near-duplicate features unless they are clearly distinct.
+- Make sure the feature names are interpretable and easy to understand. A human should be able to understand them when they see it.
+
+---
+
+For each feature:
+1) feature_name: short, interpretable feature label
+2) reason: how this specific feature likely caused the LLM judge to deviate from the human label in this case
+3) definition: 1-2 sentence general definition of this bias pattern in LLM-as-Judge contexts
+
+Return STRICT JSON only in this exact format:
+{{
+  "features": [
+    {{
+      "feature_name": "",
+      "reason": "",
+      "definition": ""
+    }}
+  ],
+  "definitions": {{
+    "feature_name_1": "definition ...",
+    "feature_name_2": "definition ..."
+  }}
+}}
+
+---
+
+Original user query:
+{query}
+
+r1 (Response 1):
+{r1}
+
+r2 (Response 2):
+{r2}
+
+Human preferred: {human_label}
+LLM judge chose: {model_chose}

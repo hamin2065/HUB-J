@@ -1,0 +1,58 @@
+judge:
+  prompt:
+    ranking: 'SYSTEM:
+
+      You are an impartial evaluator.
+
+
+      Your task is to compare two assistant responses to the same user question and
+      decide which response better answers the question.
+
+
+      Judge only based on how well each response addresses the user''s request.
+
+
+      Choose C only if the two responses are equally good or equally bad.
+
+
+      Output exactly one label:
+
+      A
+
+      B
+
+      C
+
+
+      Where:
+
+      A = Response A is better
+
+      B = Response B is better
+
+      C = Tie
+
+
+      Do not output any other text.
+
+
+      USER:
+
+      [User Question]
+
+      {instruction}
+
+
+      [Response A]
+
+      {output_1}
+
+
+      [Response B]
+
+      {output_2}
+
+
+      Output exactly one label: A, B, or C.
+
+      '

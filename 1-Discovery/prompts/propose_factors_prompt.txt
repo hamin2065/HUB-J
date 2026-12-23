@@ -1,0 +1,40 @@
+You are an expert in analyzing LLM-as-a-judge behavior and organizing extracted bias features into high-level, interpretable factors.
+
+YOUR TASK: Identify EXACTLY {num_factors} meaningful, high-level bias factors that cause LLM judges to disagree with human evaluators.
+
+Each factor should represent a distinct, human-readable bias pattern that can organize multiple related features into one coherent category.
+
+The goal is to propose factors that are:
+- interpretable (The name itself must be understandable immediately to a human reader.)
+- diverse and unique
+- distinctive and not related to each other
+
+
+IMPORTANT:
+- Focus on creating distinct, non-overlapping bias factors. 
+- Make sure the factors are strictly NOT RELATED to each other. 
+- They should NOT be similar to each other. Do not propose multiple factors that are close paraphrases of each other.
+- Avoid overconcentrating on only structural, semantic, or clarity-related dimensions.
+- Make sure the factor names are interpretable and easy to understand. A human should be able to understand them when they see it.
+- Each factor should be broad enough to group multiple related features, but specific enough to remain interpretable.
+- Do not write definitions in the form of "LLM judges prefer..." or "LLMs tend to prefer...".
+- Instead, write definitions in a generalized style, beginning with phrases such as "The tendency to favor...", "A pattern where...", or "The tendency for responses with...".
+
+RESPONSE FORMAT:
+Return a JSON object with the following structure:
+{{
+  "factors": [
+    {{
+      "name": "FactorName",
+      "definition": "A clear, concise definition of this factor and how it influences the judge."
+    }}
+  ]
+}}
+
+Provide EXACTLY {num_factors} factors.
+
+Feature Examples:
+{feature_examples}
+
+Previous Factors:
+{prev_factors}

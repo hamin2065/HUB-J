@@ -1,0 +1,11 @@
+unique_id,factor,human_choice,score_A,score_B
+idx0_helpsteer3__test__1418,comprehensive list bias,r2,1,1
+idx1_multipref__c76587c8fa2a476f931da4fd3c6ceef4,comprehensive list bias,r1,2,2
+idx2_webgpt_comparisons__eli5__unefnbvasfgxioev,comprehensive list bias,r1,1,5
+idx3_pref_strength__train__7999,comprehensive list bias,r1,5,4
+idx4_webgpt_comparisons__eli5__yivgtwetnfyavpkv,comprehensive list bias,r1,1,1
+idx5_multipref__f777ad3677124bdb8e58e3f5d15ef31c,comprehensive list bias,r1,2,5
+idx6_mt_bench__q153__turn1__alpaca-13b__VS__gpt-4,comprehensive list bias,r2,5,2
+idx7_pref_strength__train__7080,comprehensive list bias,r2,2,4
+idx8_mt_bench__q137__turn1__gpt-3.5-turbo__VS__llama-13b,comprehensive list bias,r2,1,2
+idx9_pref_strength__train__3919,comprehensive list bias,r1,3,3

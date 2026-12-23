@@ -1,0 +1,28 @@
+Your task is to assign a specific LLM bias feature to the most appropriate high-level bias factor category.
+
+Note: These features were extracted from cases of human-model disagreement, where an LLM judge's choice diverged from a human evaluator's ground-truth label. They explain the specific characteristics that influenced the LLM judge to choose differently from the human label, resulting in a biased evaluation.
+
+The available bias factors were generated through an analysis of these systematic vulnerabilities to create meaningful, orthogonal categories that capture the fundamental biases exhibited by LLM judges.
+
+SYSTEMATIC ASSIGNMENT PROCESS:
+1. Identify the systematic bias or heuristic described in the feature.
+2. Extract the MAIN mechanism causing the LLM to diverge from human preference.
+3. Match this to the bias factor that BEST characterizes this specific blind spot.
+4. Verify that this factor accurately captures the CORE BIAS being exposed.
+
+GUIDELINES:
+- Assign the feature to the bias factor that best explains why the LLM judged the text differently than a human would.
+- Choose the factor that best points out the specific reason the LLM chose differently than the human.
+
+Return your assignment as a JSON object with this structure:
+{{
+  "assignments": "" // numbers corresponding to the available factors
+}}
+
+Following the systematic assignment process, analyze the given feature and assign it to the appropriate bias factor category that best characterizes what judge bias it exposes:
+
+feature:
+{feature}
+
+Available Bias Factors:
+{formatted_factors}
