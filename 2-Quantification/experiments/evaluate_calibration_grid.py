@@ -24,7 +24,7 @@ python -m experiments.evaluate_calibration_grid \
     --grid_folder    flip_grid/exp1 \
     --save_folder    flip_grid/exp1/eval \
     --judges         gpt-4o-mini-2024-07-18 claude-haiku-4-5-20251001 \
-                     gemini-3-flash-preview qwen/qwen-plus deepseek/deepseek-v3.2 \
+                     gemini-3-flash-preview-202512 qwen/qwen-plus deepseek/deepseek-v3.2 \
     [--random_order] [--concurrency 20] [--batch_size 50] [--force]
 """
 

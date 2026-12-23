@@ -24,7 +24,7 @@ BASE_PATH/
 │   ├── ...
 │   └── comprehensive list bias_score5_individual.jsonl
 ├── claude-haiku-4-5-20251001/
-├── gemini-3-flash-preview/
+├── gemini-3-flash-preview-202512/
 ├── qwen_qwen-plus/
 └── deepseek_deepseek-v3.2/
 ```

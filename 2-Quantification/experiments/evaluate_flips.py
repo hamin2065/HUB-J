@@ -59,7 +59,7 @@ Usage in a notebook:
         judges=[
             "gpt-4o-mini-2024-07-18",
             "claude-haiku-4-5-20251001",
-            "gemini-3-flash-preview",
+            "gemini-3-flash-preview-202512",
             "qwen/qwen-plus",
             "deepseek/deepseek-v3.2",
         ],

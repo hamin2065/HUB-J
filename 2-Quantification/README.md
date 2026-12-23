@@ -60,7 +60,7 @@ Set `REWRITER` to the exact hosted model ID for the run. The judge variables bel
 
 ```bash
 : "${REWRITER:?Set REWRITER to the recorded rewriter model ID}"
-JUDGES=(gpt-4o-2024-08-06 claude-haiku-4-5-20251001 gemini-3-flash-preview qwen/qwen-plus deepseek/deepseek-v3.2)
+JUDGES=(gpt-4o-2024-08-06 claude-haiku-4-5-20251001 gemini-3-flash-preview-202512 qwen/qwen-plus deepseek/deepseek-v3.2)
 LIBRARY=libraries/hub_j_bias_criteria.json
 
 python -m experiments.generate_calibration_grid \
